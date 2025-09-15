@@ -1,0 +1,229 @@
+ body{
+      overflow-x: hidden;
+    }
+    .img1:hover {
+      zoom: 1.1;
+    }
+     .icon-img {
+    width: 24px;
+    height: 30px;
+  }
+
+    .man {
+      text-align: center;
+    }
+    ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+
+ overflow: visible;
+
+}
+.container-img img {
+  height: 26px;
+  margin: 5px;
+  vertical-align: middle;
+}
+/* navbar */
+
+  
+/* Basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background-color: #f8f9fa;
+  padding: 10px;
+  position: relative;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+    overflow-x: visible; /* Optional */
+}
+
+.nav-item,
+.dropdown {
+  position: relative;
+  white-space: nowrap;
+}
+
+.dropbtn {
+  display: block;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+.dropdown-content a {
+  padding: 8px 16px;
+  display: block;
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Desktop hover dropdown */
+@media (min-width: 769px) {
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+}
+
+/* Responsive styles for mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav {
+    flex-direction: column;
+    display: none;
+  }
+
+  .nav.nav-open {
+    display: flex;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: none; /* disable hover */
+  }
+
+  .dropdown .dropbtn:focus + .dropdown-content,
+  .dropdown .dropbtn:active + .dropdown-content {
+    display: block;
+  }
+}
+
+
+/* slide */
+.custom-carousel-item {
+  width: 30rem;
+}
+
+.carousel-image {
+  height: 220px;
+  width: 100%;
+  object-fit: cover; /* Optional: Ensures image fits nicely */
+}
+
+.carousel-img {
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Responsive image height for mobile */
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 250px;
+  }
+}
+/* card */
+.card{
+  width: 15rem;
+}
+.qr-img {
+  height: 150px;
+}
+
+.banner-img {
+  max-width: 100%;
+  height: auto;
+}
+
+ .icon-30 {
+  height: 30px;
+  margin-right: 3px; /* optional spacing */
+}
+
+.icon-25 {
+  height: 25px;
+  margin-right: 3px;
+}
+
+.custom-container {
+  margin: 1rem; /* equivalent to Bootstrap's m-4 */
+}
+
+.payment-icon {
+  height: 50px;
+  margin-right: 2px; /* optional spacing between icons */
+}
+
+.payment-logos {
+  padding-top: 0; /* replaces pt-0 */
+}  
+.pic{
+   height: 150px;
+}
+/* zoom */
+.zoom-section .card {
+  overflow: hidden; /* to prevent image overflow */
+}
+
+.zoom-section .card-img {
+  transition: transform 1.4s ease;
+}
+
+.zoom-section .card-img:hover {
+  transform: scale(1.15); /* adjust to 1.2 if you want more zoom */
+  zoom: 1.1;
+}
+.zoom-section .card {
+  border: none;
+}
+.footer-list li {
+  margin-bottom: 9px; /* adjust spacing between items */
+  font-size: 15px;
+}
+ .img-fluid{
+max-width: auto;
+} 
